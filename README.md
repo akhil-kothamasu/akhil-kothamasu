@@ -1,4 +1,10 @@
-## Hi there 👋
+👋 Hi, I’m Akhil Kothamasu
+
+I’m a Data Analyst with 3 years of experience working in enterprise environments, where I build dashboards, automate reporting workflows, and manage datasets that support day-to-day operations. My work largely involves SQL, Python, Power BI, and Azure SQL.
+
+I enjoy turning messy or unstructured data into insights that help teams make informed decisions. I’ve also worked on improving database performance, standardizing SQL scripts, and simplifying data access for reporting tools.
+
+I’m currently expanding into Data Engineering — learning more about ETL pipelines, cloud platforms, and scalable data systems.
 
 <!--
 **akhil-kothamasu/akhil-kothamasu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
